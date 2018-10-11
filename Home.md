@@ -1,1 +1,1 @@
-Vi ska göra en fanpage dedikerat till Shrek. 
+Vi ska göra en fanpage dedikerat till Disney. 
